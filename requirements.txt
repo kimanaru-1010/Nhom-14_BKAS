@@ -1,0 +1,68 @@
+# ============================
+# Python version khuyến nghị
+# ============================
+# python>=3.10,<3.12
+# Tránh python 3.12 vì torchreid, insightface chưa support ổn định
+
+# ============================
+# PyTorch (chọn 1 trong 3 option)
+# ============================
+# CPU only (Windows/Linux)
+# pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# GPU (CUDA 11.8, Linux/Colab/Ubuntu server)
+# pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cu118
+# torch>=2.0.0
+# torchvision>=0.15.0
+# torchaudio>=2.0.0 
+
+# GPU (CUDA 12.x → dùng build cu121, chạy tốt cả driver CUDA 12.8)
+# pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cu121
+# torch>=2.0.0
+# torchvision>=0.15.0
+# torchaudio>=2.0.0
+
+# ============================
+# YOLOv8 + Tracking
+# ============================
+ultralytics>=8.0.196
+
+# ============================
+# Face Recognition (InsightFace)
+# ============================
+# Nếu Windows + Python 3.11 có thể dùng .whl riêng từ HuggingFace
+insightface @ https://huggingface.co/hanamizuki-ai/insightface-releases/resolve/main/insightface-0.7.3-cp311-cp311-win_amd64.whl
+# insightface>=0.7.3
+onnx>=1.14.0
+# Nếu dùng GPU thì cài onnxruntime-gpu, nếu không thì cài onnxruntime
+onnxruntime>=1.17.0
+onnxruntime-gpu>=1.17.0
+
+# ============================
+# Person Re-Identification
+# ============================
+torchreid>=0.2.5
+faiss-cpu>=1.7.4
+scikit-learn>=1.3.0
+
+# ============================
+# Computer Vision
+# ============================
+opencv-python==4.10.0.84
+opencv-contrib-python==4.10.0.84
+
+# ============================
+# Utilities (Misc)
+# ============================
+numpy>=1.24,<2.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+seaborn>=0.13.0
+scipy>=1.11.0
+tqdm>=4.65.0
+pyyaml>=6.0
+gdown
+tensorboard
